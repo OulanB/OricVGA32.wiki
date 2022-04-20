@@ -20,9 +20,9 @@ Top line :
 
 Bottom line :
 * `00` : current tape part under the head 
-* `00%` : when reading % of part readed
+* `00%` : when reading, % of part read
 * `name` : oric side name of part
-* '0000' : start address  
+* `0000' : start address  
 * `0000` : end address
 * `_` : A means autostart part
 * ` ` : B basic, C code , ...
@@ -35,7 +35,8 @@ F12 toggle tapes load/save/changes ...
 <img src="https://user-images.githubusercontent.com/16445297/164299112-2a8b843b-030e-45e3-9a4e-2361fef88ec4.jpg" width="500" />
 
 Use up, down arrow keys, pg up, pg down to navigate files, use <backspace> to go one dir up, use <ret> on a dir to enter it 
-<ret> on a .tap file load it
+
+<ret> on a .tap file load it.
 
 Top line 
 * `Delete` : delete | D : delete selected file (with confirmation)
