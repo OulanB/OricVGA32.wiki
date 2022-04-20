@@ -23,7 +23,7 @@ Bottom line :
 * `00` : current tape part under the head 
 * `00%` : when reading, % of part read
 * `name` : oric side name of part
-* `0000' : start address  
+* `0000` : start address  
 * `0000` : end address
 * `_` : A means autostart part
 * ` ` : B basic, C code , ...
