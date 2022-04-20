@@ -6,6 +6,7 @@ To compile, use the following configuration (I use a 1.0.6 espressif arduino ide
 
 <img src="https://user-images.githubusercontent.com/16445297/164302815-e0d41d5e-cdbc-4c09-95ba-545aa5789b3a.png" width="500" />
 
+CTRL-ALT-BACKSPACE : reset Oric
 
 F11 toggle tape informations : tapes are 512KB max long (circa 45 minutes tape), can have 64 parts.
 
@@ -57,7 +58,7 @@ Bottom line
 * `Ren` : R : rename the tape (in memory), save it after to write the file back to filesystem
 * `-` :  : 
 
-For confirmation 
+For confirmation :
 
 <img src="https://user-images.githubusercontent.com/16445297/164304124-2dfd3ea5-5b81-4794-99f7-23b241ee9f34.jpg" width="500" />
 
