@@ -47,7 +47,7 @@ When value greater than 20000 appears, crash will follow soon ;)
 
 ## Some infos to use:
 
-CTRL-ALT-BACKSPACE : reset Oric
+`CTRL`-`ALT`-`BACKSPACE` : reset Oric
 
 `F11` toggle tape informations : tapes are 512KB max long (circa 45 minutes tape), can have 64 parts.
 
