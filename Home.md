@@ -45,7 +45,7 @@ This can be measured by uncommentinng line `// log_d("loop avg %d %d", tSum / tN
 in file `EmulOric2.ino` near line 63. On the serial monitor, loop avg should stay aroung 12000. 
 When value greater than 20000 appears, crash will follow soon ;) 
 
-## for sound config
+## Sound config:
 
 Change line 139 in `EmulOric2.ino` file from `ym2149Init(2):` to `ym2149Init(1);` to use synchronous sound.
 
