@@ -45,6 +45,14 @@ This can be measured by uncommentinng line `// log_d("loop avg %d %d", tSum / tN
 in file `EmulOric2.ino` near line 63. On the serial monitor, loop avg should stay aroung 12000. 
 When value greater than 20000 appears, crash will follow soon ;) 
 
+## for sound config
+
+Change line 139 in `EmulOric2.ino` file from `ym2149Init(2):` to `ym2149Init(1);` to use synchronous sound.
+
+With 1 : be careful, the wave form is generated synchronously with 6502 but is played from a asynchronous task so some delay can appear with time.
+
+With 2 : no delay possible but the sound can be quite bad for some music. ie pulsoids is very bad with 2 and good with 1 ...
+
 ## Some infos to use:
 
 `CTRL`-`ALT`-`BACKSPACE` : reset Oric
